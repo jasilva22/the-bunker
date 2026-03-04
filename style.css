@@ -57,6 +57,7 @@ h1,h2,h3,h4,h5,h6,p,a {
 .tall-70    {min-height: 70vh;}
 .tall-80    {min-height: 80vh;}
 .tall-90    {min-height: 90vh;}
+.tall-100   {min-height: 100vh;}
 
 .padded     {padding: 5%;}
 .padded-lg  {padding: 10%;}
@@ -184,6 +185,34 @@ footer p {
 .bg-padded {padding-bottom: 30%;}
 .social-banner {
     background-position: 50% 17%;
+}
+
+/* Explore Page Styles */
+
+.explore-page h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: normal;
+    text-align: center;
+}
+
+.explore-page a {
+    display: block;
+    text-align: center;
+    border: 1px solid;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.explore-page .featured {
+    background-color: tan;
+    color: #24282B;
+    border: 1px solid tan;
+}
+
+.capped-width {
+    max-width: 1200px;
+    margin: auto;
 }
 
 /* Media Queries - Small Screens = max width is 48em (which in pixels is 48*16 = 768px */
